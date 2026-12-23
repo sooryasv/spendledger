@@ -1,0 +1,25 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets & local scratch files
+.env
+.env.*
+!.env.example
+lab_schema.sql
+
+# Frontend (Node / Vite)
+frontend/node_modules/
+frontend/dist/
+*.local
+
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db
